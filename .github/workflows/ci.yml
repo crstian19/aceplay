@@ -41,7 +41,7 @@ jobs:
     # go vet step). Pinned instead of "latest" so a new release cannot turn CI
     # red on its own — Renovate bumps it.
     - name: Run golangci-lint
-      uses: golangci/golangci-lint-action@v9.3.0
+      uses: golangci/golangci-lint-action@v10.0.0
       with:
         version: v2.16.0
         args: --timeout=5m
