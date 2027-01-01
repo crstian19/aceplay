@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.4.8](https://github.com/crstian19/aceplay/releases/tag/v0.4.8)
+
+[Compare to previous version](https://github.com/crstian19/aceplay/compare/v0.4.7...v0.4.8)
+
+### Bug Fixes
+
+- **deps**: update module charm.land/lipgloss/v2 to v2.1.2 (#43) ([b1b95a6](https://github.com/crstian19/aceplay/commit/b1b95a69dc3fd272f0435dc670ae1eedb5f07d81))
+
 ## [v0.4.7](https://github.com/crstian19/aceplay/releases/tag/v0.4.7)
 
 [Compare to previous version](https://github.com/crstian19/aceplay/compare/v0.4.6...v0.4.7)
